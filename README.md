@@ -165,7 +165,7 @@ The application downloads its required MediaPipe models automatically on the fir
 | C | Recalibrate face (keeps hand calibration) |
 | 1–9, 0, - | Force-show individual reactions for 2 seconds |
 
-## 📹 Using MemeReaction in Video Meetings
+## Using MemeReaction in Video Meetings
 
 MemeReaction can publish your webcam feed through a virtual camera.
 
